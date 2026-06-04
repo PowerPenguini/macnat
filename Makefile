@@ -3,7 +3,7 @@ foxlab_macnat-y := main.o control.o hooks.o state.o
 
 KDIR ?= /lib/modules/$(shell uname -r)/build
 SRC_DIR := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
-BUILD_DIR ?= $(abspath $(SRC_DIR)/../../build/macnat)
+BUILD_DIR ?= $(abspath $(SRC_DIR)/build)
 SOURCES := foxlab_macnat.h main.c control.c hooks.c state.c
 
 .PHONY: all clean
